@@ -1,0 +1,7 @@
+{
+  "terminal.integrated.inheritEnv": true,
+  "terminal.integrated.env.windows": {
+    "PATH": "C:\\\\tools\\\\pngquant;C:\\\\poppler\\\\Library\\\\bin;C:\\\\Program Files\\\\Tesseract-OCR;${env:PATH}",
+    "TESSDATA_PREFIX": "C:\\\\Program Files\\\\Tesseract-OCR"
+  }
+}

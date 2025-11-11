@@ -1,0 +1,8 @@
+tesseract-ocr
+tesseract-ocr-eng
+tesseract-ocr-fra
+poppler-utils
+ghostscript
+qpdf
+pngquant
+unpaper

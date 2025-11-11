@@ -1,0 +1,2 @@
+$env:TESSDATA_PREFIX = "C:\Program Files\Tesseract-OCR"
+$env:Path = "C:\Program Files\Tesseract-OCR;$env:Path"
